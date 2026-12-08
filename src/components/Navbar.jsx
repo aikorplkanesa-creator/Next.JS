@@ -10,6 +10,7 @@ const menu = [
   { href: "/tentang", label: "Tentang" },
   { href: "/proyek", label: "Proyek" },
   { href: "/keahlian", label: "Keahlian" },
+  { href: "/buku-tamu", label: "Buku Tamu"},
   { href: "/kontak", label: "Kontak" },
 ];
 

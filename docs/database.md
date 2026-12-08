@@ -74,7 +74,22 @@ Daftar jadwal belajar dan pengerjaan tugas Muhammad Aiko Anail Adi.
 | `kegiatan` | `text` | deskripsi kegiatan, `mengerjakan tugas praktik` | 
 | `hari` | `text` | Hari pelaksanaan kegiatan, `rabu` |
 | `waktu` | `text` | Rentang jam pelaksanaan kegiatan, `19.00 - 20.00` |
-| `kegiatan` | `text` | deskripsi kegiatan, `Merekam video dan menulis laporan` | 
+| `kegiatan` | `text` | deskripsi kegiatan, `Merekam video dan menulis laporan` |
+
 
 RLS aktif. policy `pengunjung boleh membaca jadwal`: peran `anon` boleh `select` semua baris.
 
+
+
+## Table `buku_tamu`
+
+Pesan publik dari halaman Buku Tamu . Dibuat dengan SQL `create table` di SQL Editor.
+
+| Kolom | Tipe | Keterangan |
+| --- | --- | --- |
+| `id` | `int8` | Primary Key , nomor otomatis 1, 2, 3 ... | 
+| `created_at` | `timestamptz` | Waktu baris dibuat , terisi otomatis dengan `now()` |
+| `nama` | `text` | Isi pesan (wajib) |
+| `disematkan` | `bool` | `true` jika pesan disematkan di atas bawaan `False` | 
+
+RLS aktif Policy `pengunjung boleh membaca buku tamu` (`select`) dan `pengunjung boleh menulis buku tamu` (`insert`) untuk peran `anon`. Mengubah dan menghapus pesan hanya lewat halaman `/kelola` dengan secret Key. 

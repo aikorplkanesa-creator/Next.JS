@@ -29,7 +29,7 @@ export default function NotFound() {
         
       
         <p className="mt-3 text-xs md:text-sm text-gray-500 max-w-md mx-auto">
-          Alamat yang kamu buka tidak ada atau salah memasukkan.
+          Alamat yang kamu buka tidak ada atau salah memasukkan alamat
         </p>
         
        
