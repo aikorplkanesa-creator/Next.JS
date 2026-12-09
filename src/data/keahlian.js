@@ -25,4 +25,5 @@ export const detailKeahlian = {
     level: "Dasar",
     deskripsi: "Memahami konsep seperti document, const , if dan perulangan pada javascript"
   }
+  
 };

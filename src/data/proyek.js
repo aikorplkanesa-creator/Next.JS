@@ -20,7 +20,7 @@ export const proyek = [
         gambar:"/proyek/proyek.png",
         deskripsi:"Modul-2 yang di buat dengan css dan html, css untuk menyesuaikan besar dan arah text tersebut",
         fitur:[
-             "menggunakan html untuk membuat text dan judul dan class untuk pengenal pada css",
+            "menggunakan html untuk membuat text dan judul dan class untuk pengenal pada css",
             "menata text dengan jelas",
             "menggunakan css untuk pemilihan warna , border serta penataan text",
         ],
