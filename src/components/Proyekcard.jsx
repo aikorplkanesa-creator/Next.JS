@@ -23,7 +23,7 @@ export default function Proyekcard({ proyek }) {
       <Card className="h-full overflow-hidden">
         <div className="relative h-48 w-full overflow-hidden">
           <Image
-            src={proyek.gambar_url.trim()}
+            src={proyek.gambar_url}
             alt={`Tangkapan layar ${proyek.judul}`}
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
