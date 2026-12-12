@@ -59,7 +59,9 @@ export default async function DetailProyek({ params }) {
 
       <div className="mt-3 flex flex-wrap items-center gap-3">
         {kategori.map((kat, index) => (
-          <Badge key={index}>{kat.trim()}</Badge>
+          <Badge key={index} variant={kat.trim().toLowerCase()}>
+            {kat.trim()}
+          </Badge>
         ))}
 
         <span className="text-sm text-muted-foreground">
